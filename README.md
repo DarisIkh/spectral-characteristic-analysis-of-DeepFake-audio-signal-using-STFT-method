@@ -1,8 +1,6 @@
 # Deepfake Audio Detection using Log-Mel Spectrogram & CNN
 
-Author: 
-Mohammad Tyas Subianto
-Daris Ikhwana Khoir Suhaya
+Author: Mohammad Tyas Subianto, Daris Ikhwana Khoir Suhaya
 
 Accuracy: 86% | Recall (Fake): 91%
 
